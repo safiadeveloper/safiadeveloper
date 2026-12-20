@@ -51,7 +51,7 @@ I am a 2026 **BSIT** graduate from the **University of Southern Punjab, Multan**
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/safiadeveloper/safiadeveloper/output/github-contribution-grid-snake-dark.svg">
